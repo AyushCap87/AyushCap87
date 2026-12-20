@@ -11,7 +11,7 @@ Building practical projects, strengthening problem-solving skills, and learning 
 </p>
 
 <p>
-  <a href="https://github.com/AYUSHYADAV35">
+  <a href="https://github.com/AyushCap87">
     <img src="https://img.shields.io/badge/GitHub-AYUSHYADAV35-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="mailto:a73509799@gmail.com">
@@ -83,22 +83,22 @@ An e-commerce website project focused on product browsing and shopping-related i
 
 **Tech:** HTML, CSS, JavaScript
 
-🔗 [Live Demo](https://ayushyadav35.github.io/major-project-mini-amazon/) · [Source Code](https://github.com/AYUSHYADAV35/major-project-mini-amazon)
+🔗 [Live Demo](https://AyushCap87.github.io/major-project-mini-amazon/) · [Source Code](https://github.com/AyushCap87/major-project-mini-amazon)
 
 ### 2. Weather App
 A web application project for exploring weather information through a simple interface.
 
-🔗 [Live Demo](https://ayushyadav35.github.io/-WEATHER-APP-/) · [Source Code](https://github.com/AYUSHYADAV35/-WEATHER-APP-)
+🔗 [Live Demo](https://AyushCap87.github.io/-WEATHER-APP-/) · [Source Code](https://github.com/AyushCap87/-WEATHER-APP-)
 
 ### 3. Personal Portfolio
 A personal website project showcasing my profile, skills, and development work.
 
-🔗 [Live Demo](https://ayushyadav35.github.io/portfolio/) · [Source Code](https://github.com/AYUSHYADAV35/portfolio)
+🔗 [Live Demo](https://AyushCap87.github.io/portfolio/) · [Source Code](https://github.com/AyushCap87/portfolio)
 
 ### 4. Digital Clock
 A browser-based digital clock project created to practise frontend development and JavaScript.
 
-🔗 [Live Demo](https://ayushyadav35.github.io/week2-digital-clock/) · [Source Code](https://github.com/AYUSHYADAV35/week2-digital-clock)
+🔗 [Live Demo](https://AyushCap87.github.io/week2-digital-clock/) · [Source Code](https://github.com/AyushCap87/week2-digital-clock)
 
 ---
 
@@ -120,7 +120,7 @@ Secondary Education | July 2020 – June 2022
 
 ## 📜 Certifications
 
-- [Oracle AI Certification and Course](https://drive.google.com/file/d/10EUEEMeSPacxcyWF6aX4LzCQpT8vJpzn/view?usp=drive_link)
+- [Deloitte AI Certification and Course](https://drive.google.com/file/d/10EUEEMeSPacxcyWF6aX4LzCQpT8vJpzn/view?usp=drive_link)
 - [Deloitte Cybersecurity Job Simulation](https://drive.google.com/file/d/128igleOGHqmoYFH4Vh5lfReCPzlwXhBN/view?usp=drive_link)
 
 ---
@@ -160,7 +160,7 @@ Secondary Education | July 2020 – June 2022
 I'm open to connecting with developers, learning from new experiences, and exploring software development internship opportunities.
 
 <p align="center">
-  <a href="https://github.com/AYUSHYADAV35">
+  <a href="https://github.com/AyushCap87">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:a73509799@gmail.com">
