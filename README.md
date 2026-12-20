@@ -11,7 +11,7 @@ Building practical projects, strengthening problem-solving skills, and learning 
 </p>
 
 <p>
-  <a href="https://github.com/AyushCap87">
+  <a href="https://github.com/AyushCap8">
     <img src="https://img.shields.io/badge/GitHub-AYUSHYADAV35-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="mailto:a73509799@gmail.com">
@@ -120,7 +120,7 @@ Secondary Education | July 2020 – June 2022
 
 ## 📜 Certifications
 
-- [Deloitte AI Certification and Course](https://drive.google.com/file/d/10EUEEMeSPacxcyWF6aX4LzCQpT8vJpzn/view?usp=drive_link)
+- [Deloitte Data Analytics Certification and Course](https://drive.google.com/file/d/10EUEEMeSPacxcyWF6aX4LzCQpT8vJpzn/view?usp=drive_link)
 - [Deloitte Cybersecurity Job Simulation](https://drive.google.com/file/d/128igleOGHqmoYFH4Vh5lfReCPzlwXhBN/view?usp=drive_link)
 
 ---
