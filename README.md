@@ -11,7 +11,7 @@ Building practical projects, strengthening problem-solving skills, and learning 
 </p>
 
 <p>
-  <a href="https://github.com/AyushCap8">
+  <a href="https://github.com/AyushCap87">
     <img src="https://img.shields.io/badge/GitHub-AYUSHYADAV35-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="mailto:a73509799@gmail.com">
